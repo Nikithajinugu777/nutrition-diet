@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eat Smart Live Strong</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Eat Smart Live Strong</h1>
+        <p class="slogan">Nourish your body, empower your life!</p>
+        <div id="greeting" class="greeting"></div>
+        <div id="motivation" class="motivation"></div>
+        <div class="header-row">
+            <div id="streaks" class="streaks"></div>
+            <button id="dark-toggle" class="dark-toggle" title="Toggle dark mode">🌙</button>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#tips" class="nav-link" data-section="tips">Smart Tips</a></li>
+                <li><a href="#planner" class="nav-link" data-section="planner">Meal Planner</a></li>
+                <li><a href="#tracker" class="nav-link" data-section="tracker">Nutrition Tracker</a></li>
+                <li><a href="#recipes" class="nav-link" data-section="recipes">Recipes</a></li>
+                <li><a href="#water" class="nav-link" data-section="water">Water Tracker</a></li>
+                <li><a href="#bmi" class="nav-link" data-section="bmi">BMI Calculator</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="home" class="main-section">
+            <h2>Welcome to Eat Smart Live Strong</h2>
+            <div id="tip-of-day" class="tip-of-day"></div>
+            <button id="new-tip" class="tip-btn">Show another tip</button>
+            <p>Your companion for healthy eating, meal planning, and nutrition awareness. Start your journey to a healthier you!</p>
+        </section>
+        <section id="tips" class="main-section" style="display:none;">
+            <h2>Smart Eating Tips</h2>
+            <div class="tips-container">
+                <!-- Tips will be injected by JS -->
+            </div>
+            <button id="toggle-tips">Show/Hide Tips</button>
+        </section>
+        <section id="planner" class="main-section" style="display:none;">
+            <h2>Meal Planner</h2>
+            <form id="meal-planner-form">
+                <label>Breakfast:
+                    <select name="breakfast">
+                        <option value="Oatmeal">Oatmeal</option>
+                        <option value="Greek Yogurt">Greek Yogurt</option>
+                        <option value="Fruit Salad">Fruit Salad</option>
+                        <option value="Eggs & Toast">Eggs & Toast</option>
+                    </select>
+                </label>
+                <label>Lunch:
+                    <select name="lunch">
+                        <option value="Grilled Chicken Salad">Grilled Chicken Salad</option>
+                        <option value="Veggie Wrap">Veggie Wrap</option>
+                        <option value="Quinoa Bowl">Quinoa Bowl</option>
+                        <option value="Lentil Soup">Lentil Soup</option>
+                    </select>
+                </label>
+                <label>Dinner:
+                    <select name="dinner">
+                        <option value="Baked Salmon">Baked Salmon</option>
+                        <option value="Stir-fried Tofu">Stir-fried Tofu</option>
+                        <option value="Chicken & Veggies">Chicken & Veggies</option>
+                        <option value="Veggie Pasta">Veggie Pasta</option>
+                    </select>
+                </label>
+                <button type="submit">Save Plan</button>
+            </form>
+            <div id="meal-plan-result"></div>
+        </section>
+        <section id="tracker" class="main-section" style="display:none;">
+            <h2>Nutrition Tracker</h2>
+            <form id="tracker-form">
+                <input type="text" id="food-input" placeholder="Enter food item" required>
+                <button type="submit">Add</button>
+            </form>
+            <ul id="food-list"></ul>
+            <div id="calorie-total">Total Calories: 0</div>
+            <div id="nutrition-chart" class="nutrition-chart"></div>
+        </section>
+        <section id="recipes" class="main-section" style="display:none;">
+            <h2>Healthy Recipes</h2>
+            <div class="recipes-container">
+                <!-- Recipe cards will be injected by JS, with flip structure -->
+            </div>
+        </section>
+        <section id="water" class="main-section" style="display:none;">
+            <h2>Water Intake Tracker</h2>
+            <div id="water-tracker">
+                <div id="water-glasses" class="water-glasses"></div>
+                <div class="water-progress-bar-bg"><div id="water-progress-bar" class="water-progress-bar"></div></div>
+                <button id="reset-water">Reset</button>
+                <p id="water-count">Glasses today: 0</p>
+            </div>
+            <div id="confetti" class="confetti" style="display:none;"></div>
+        </section>
+        <section id="bmi" class="main-section" style="display:none;">
+            <h2>BMI Calculator</h2>
+            <form id="bmi-form">
+                <label>Height (cm): <input type="number" id="bmi-height" required></label>
+                <label>Weight (kg): <input type="number" id="bmi-weight" required></label>
+                <button type="submit">Calculate BMI</button>
+            </form>
+            <div id="bmi-result"></div>
+        </section>
+    </main>
+    <div id="reminder-popup" class="popup" style="display:none;">
+        <span id="reminder-message"></span>
+        <button id="close-popup">Close</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

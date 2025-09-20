@@ -1,0 +1,196 @@
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background: #f7fafc;
+    color: #222;
+}
+header {
+    background: #4caf50;
+    color: #fff;
+    padding: 1.5rem 1rem 1rem 1rem;
+    text-align: center;
+}
+.slogan {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+}
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+}
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 0.3rem 0.7rem;
+    border-radius: 4px;
+    transition: background 0.2s;
+}
+nav a.active, nav a:hover {
+    background: #388e3c;
+}
+main {
+    max-width: 700px;
+    margin: 2rem auto;
+    padding: 1rem;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+}
+.main-section {
+    display: block;
+}
+.tips-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+.tip-card {
+    background: #e8f5e9;
+    border-left: 5px solid #4caf50;
+    border-radius: 7px;
+    padding: 1rem;
+    flex: 1 1 200px;
+    min-width: 180px;
+    box-shadow: 0 1px 4px rgba(76,175,80,0.07);
+}
+#toggle-tips {
+    background: #4caf50;
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1rem;
+    margin-bottom: 1rem;
+}
+#toggle-tips:hover {
+    background: #388e3c;
+}
+form label {
+    display: block;
+    margin: 1rem 0 0.5rem 0;
+    font-weight: 500;
+}
+form select, form input[type="text"] {
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 4px;
+    border: 1px solid #bdbdbd;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+form button[type="submit"] {
+    background: #4caf50;
+    color: #fff;
+    border: none;
+    padding: 0.6rem 1.5rem;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    margin-top: 0.5rem;
+}
+form button[type="submit"]:hover {
+    background: #388e3c;
+}
+#meal-plan-result {
+    margin-top: 1rem;
+    background: #e3f2fd;
+    padding: 0.8rem;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+#food-list {
+    list-style: none;
+    padding: 0;
+    margin: 1rem 0;
+}
+#food-list li {
+    background: #f1f8e9;
+    margin-bottom: 0.5rem;
+    padding: 0.5rem 0.8rem;
+    border-radius: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+#calorie-total {
+    font-weight: bold;
+    margin-top: 1rem;
+    color: #388e3c;
+}
+.recipes-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2rem;
+    margin-top: 1rem;
+}
+.recipe-card {
+    background: #fffde7;
+    border: 1px solid #ffe082;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(255,193,7,0.07);
+    padding: 1rem;
+    flex: 1 1 220px;
+    min-width: 200px;
+    max-width: 260px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.recipe-card img {
+    width: 100%;
+    max-width: 180px;
+    border-radius: 6px;
+    margin-bottom: 0.7rem;
+}
+.recipe-card h3 {
+    margin: 0.5rem 0 0.3rem 0;
+    font-size: 1.1rem;
+}
+.recipe-card ul {
+    padding-left: 1.2rem;
+    margin: 0.3rem 0 0 0;
+    font-size: 0.97rem;
+}
+.popup {
+    position: fixed;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #fff;
+    border: 2px solid #4caf50;
+    border-radius: 10px;
+    box-shadow: 0 4px 16px rgba(76,175,80,0.15);
+    padding: 2rem 1.5rem 1.2rem 1.5rem;
+    z-index: 1000;
+    text-align: center;
+}
+#close-popup {
+    background: #4caf50;
+    color: #fff;
+    border: none;
+    padding: 0.5rem 1.2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 1rem;
+}
+#close-popup:hover {
+    background: #388e3c;
+}
+@media (max-width: 800px) {
+    main {
+        max-width: 98vw;
+        margin: 1rem;
+        padding: 0.5rem;
+    }
+    .recipes-container, .tips-container {
+        flex-direction: column;
+        gap: 0.7rem;
+    }
+} 
